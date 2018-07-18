@@ -1,4 +1,4 @@
-### Sidebar 
+### Quick Links 
 
 _Pin useful things here_
 
