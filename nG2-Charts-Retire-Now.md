@@ -15,7 +15,8 @@ In your App's module: 
 imports: [  ChartsModule  ]
 ```
 
-## **To import data in**
+## **Importing Data**
 
 
+[Ng2 Charts Documentation](https://valor-software.com/ng2-charts/)
 
