@@ -15,7 +15,7 @@ In your App's module: 
 imports: [  ChartsModule  ]
 ```
 
-## **To import data in **
+## **To import data in**
 
 
 
