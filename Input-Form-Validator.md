@@ -29,7 +29,7 @@ Form Group Example:
 });
 ```
 
-We could use a Form Builder to make things easier. We use the formBuilder.group function to create our FormGroup by supplying an object containing each of our FormControls. We must also set the formGroup property on the parent <form> to have the same name as our FormBuilder group, which would look like this:
+We could use a Form Builder to make things easier. We use the **formBuilder.group** function to create our FormGroup by supplying an object containing each of our FormControls. We must also set the formGroup property on the parent <form> to have the same name as our FormBuilder group, which would look like this:
 
 ```this.myForm = formBuilder.group({
     firstName: ['value'],
