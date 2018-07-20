@@ -11,9 +11,11 @@ When building forms in Angular 2 it is important to understand what a FormContro
 A FormControl is tied to an input field, it has a value (i.e. the value the user has entered), and a validation state (i.e. whether or not the value is valid based on an optional validation function). A FormGroup is a collection of FormControls.
 
 **Form Control Example**
+
 `his.myControl = new FormControl('value', *validation function goes here*, *asynchronous validation function goes here*);
 `
 and this is tied to the input in the template by using the ngControl directive:
+
 `<ion-input formControlName="myControl" type="text"></ion-input>
 `
 
