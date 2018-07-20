@@ -15,6 +15,7 @@ A FormControl is tied to an input field, it has a value (i.e. the value the user
 `
 this.myControl = new FormControl('value', *validation function goes here*, *asynchronous validation function goes here*);
 `
+
 and this is tied to the input in the template by using the ngControl directive:
 
 `
@@ -52,6 +53,8 @@ import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 `
 constructor(public navCtrl: NavController, public formBuilder: FormBuilder) {}
 `
+
+
 **For more resources**
 https://ionicframework.com/docs/developer-resources/forms/
 https://www.joshmorony.com/advanced-forms-validation-in-ionic-2/
