@@ -12,14 +12,16 @@ A FormControl is tied to an input field, it has a value (i.e. the value the user
 
 **Form Control Example**
 
-`his.myControl = new FormControl('value', *validation function goes here*, *asynchronous validation function goes here*);
+`
+this.myControl = new FormControl('value', *validation function goes here*, *asynchronous validation function goes here*);
 `
 and this is tied to the input in the template by using the ngControl directive:
 
-`<ion-input formControlName="myControl" type="text"></ion-input>
+`
+<ion-input formControlName="myControl" type="text"></ion-input>
 `
 
-Form Group Example
+Form Group Example:
 ```this.myForm = new FormGroup({
     firstName: new FormControl('Josh'),
     lastName: new FormControl('Morony')
@@ -41,10 +43,14 @@ We could use a Form Builder to make things easier. We use the formBuilder.group 
     <ion-input formControlName="age" type="number"></ion-input>
 </form
 ```
-**To Use FormBuilders**, the following needs to be imported to the page and contructor:
-`import { FormBuilder, FormGroup, Validators } from '@angular/forms';
+**To Use FormBuilders** 
+the following needs to be imported to the page and contructor:
+
 `
-`constructor(public navCtrl: NavController, public formBuilder: FormBuilder) {}
+import { FormBuilder, FormGroup, Validators } from '@angular/forms';
+`
+`
+constructor(public navCtrl: NavController, public formBuilder: FormBuilder) {}
 `
 **For more resources**
 https://ionicframework.com/docs/developer-resources/forms/
