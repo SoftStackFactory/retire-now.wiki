@@ -7,6 +7,7 @@
         66 y * 12 m = 792 m 
         792 m + 8 m = 800 m 
    - possibly could just have a conditional for each birth year scenario after 1952 
+   - people born on Jan 1st are calculated as being born in the previous year 
 
 Calculation for How Many Month's Alive:
 
