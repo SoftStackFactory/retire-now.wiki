@@ -5,6 +5,7 @@
 3. calculate total months alive to reach full retirement age based on birth year
 
    - Ex. (1958 FRA = 66 years and 8 months) 
+
         66 y * 12 m = 792 m 
         792 m + 8 m = 800 m 
 
@@ -22,6 +23,7 @@ Calculation for How Many Month's Alive:
        60 y * 12 m = 720 m
        7 m - 7 m = 0 m
        720m + 0 = 720 m old
+
    - Notes: Need a conditional for those born on 1st day of the month
 
 Calculation for early retirement payout:
