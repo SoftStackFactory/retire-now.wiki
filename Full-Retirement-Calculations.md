@@ -2,8 +2,7 @@
 
 1. grab user's birthday from their user model
 2. if user is born in 1952 or earlier they are already at full retirement age, and doesn't need to be calculated
-3. calculate total months alive to reach full retirement age based on birth year
-
+3. calculate total months alive to reach full retirement age based on birth year:
    - Ex. (1958 FRA = 66 years and 8 months) 
 
         66 y * 12 m = 792 m 
