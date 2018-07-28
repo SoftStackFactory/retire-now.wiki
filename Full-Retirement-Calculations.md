@@ -8,7 +8,8 @@
         792 m + 8 m = 800 m 
    - possibly could just have a conditional for each birth year scenario after 1952 
 
-Calculation for How Many Month's Alive
+Calculation for How Many Month's Alive:
+
 1. grab user's birthday from their user model
 2. if user is born in 1952 or earlier they are already at full retirement age, and doesn't need to be calculated
 3. convert user's birthday into total months alive from current date
